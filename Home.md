@@ -23,12 +23,17 @@ LINE、Teamsなど世間一般に出回っているメッセンジャーアプ�
 
 ### HTTPリクエスト/レスポンスの構造
 
+まずはGETリクエストの例として
 Yahoo Japan 天気予報(weather.yahoo.co.jp)の東京(13番)にアクセスした際の
 HTTPリクエストとレスポンスを掲載します。
 
-■ HTTPリクエストの例
+■ HTTPリクエストの例 (GET)
 ![test](https://github.com/S-Yajima/httprequest/wiki/img/03_req_sample.png)
 
 ■ HTTPレスポンスの例
 ![test](https://github.com/S-Yajima/httprequest/wiki/img/04_res_sample.png)
+
+■ HTTPリクエストの例 (POST)
+
+![test](https://github.com/S-Yajima/httprequest/wiki/img/06_post_req_sample.png)
 
