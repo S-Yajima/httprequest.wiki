@@ -30,10 +30,28 @@ HTTPリクエストとレスポンスを掲載します。
 ■ HTTPリクエストの例 (GET)
 ![test](https://github.com/S-Yajima/httprequest/wiki/img/03_req_sample.png)
 
+先頭にメソッドを示す「GET」の文字列が存在します。
+次にURLパスを示す「/weather/jp/13/」が存在し、そのあとに「？」を挟んで、GETパラメータ「day=1」が存在します。
+GETパラメータはブラウザのURLアドレスバーに表示されます。
+さらにHTTPのバージョンを示す文字が含まれています。
+
+HTTPリクエストの1行目はリクエストラインと呼ばれ、2行目からはHTTPリクエストヘッダの情報が続きます。
+
+
 ■ HTTPレスポンスの例
 ![test](https://github.com/S-Yajima/httprequest/wiki/img/04_res_sample.png)
+
+先頭の行はステータスラインと呼ばれ、例ではstatusコードを示す値「200」が存在します。
+2行目から続くレスポンスヘッダから1行の空行を挟み、「レスポンスボディ」が存在します。
+
+レスポンスボディはHTML、XMLであるケースのみではなく、Scriptや画像ファイルのバイナリ情報というケースもあります。
+
 
 ■ HTTPリクエストの例 (POST)
 
 ![test](https://github.com/S-Yajima/httprequest/wiki/img/06_post_req_sample.png)
 
+リクエストラインの先頭がGETではなくPOSTと記載されています。
+HTTPリクエストヘッダの終行からさらに空行を1行挟み、POSTパラメータが存在します。
+
+POSTパラメータはブラウザのURLアドレスバーには表示されません。
