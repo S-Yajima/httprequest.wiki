@@ -11,7 +11,7 @@ HTTPリクエストの主な役割は、クライアントがサーバーに対�
 クライアントからサーバーに対しHTTPリクエストを送信することで処理を要求し、
 サーバーはクライアントにHTTPレスポンスを送信することで要求された処理の結果を返します。
 
-![test](https://github.com/S-Yajima/httprequest/wiki/img/01_HTTP概要.png)
+![test](https://github.com/S-Yajima/httprequest/wiki/img/01_HTTP.png)
 
 
 サーバーに要求するクライアント側のアプリケーションはEdgeやChromeなどブラウザとは限りません。
