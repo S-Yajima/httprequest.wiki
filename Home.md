@@ -25,18 +25,12 @@ LINE、Teamsなど世間一般に出回っているメッセンジャーアプ�
 
 ### HTTPリクエスト/レスポンスの構造
 
-`GET /weather/jp/13/?day=1 HTTP/2
-Host: weather.yahoo.co.jp
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: ja,en-US;q=0.7,en;q=0.3
-Accept-Encoding: gzip, deflate, br`
-`Upgrade-Insecure-Requests: 1`
-`Sec-Fetch-Dest: document`
-`Sec-Fetch-Mode: navigate`
-`Sec-Fetch-Site: none`
-`Sec-Fetch-User: ?1`
-`Priority: u=0, i`
-`Te: trailers`
+Yahoo Japan 天気予報(weather.yahoo.co.jp)の東京(13番)にアクセスした際の
+HTTPリクエストとレスポンスを掲載します。
 
+■ HTTPリクエストの例
+![test](https://github.com/S-Yajima/httprequest/wiki/img/03_req_sample.png)
+
+■ HTTPレスポンスの例
+![test](https://github.com/S-Yajima/httprequest/wiki/img/04_res_sample.png)
 
