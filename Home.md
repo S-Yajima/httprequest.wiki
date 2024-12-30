@@ -17,5 +17,5 @@ LINE、Teamsなど世間一般に出回っているメッセンジャーアプ�
 
 例えば、様々なアプリケーションが新規バージョンの存在確認をHTTPリクエストで行っています。
 
-![](https://photos.google.com/photo/AF1QipMK80-0QZCHK6TGlCpAMFlt1wo7XH1cqHPS_GrB)
+
 
