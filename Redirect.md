@@ -10,9 +10,13 @@
 いずれにしても、リクエスト→レスポンスの1往復で、
 ブラウザに表示する正常な画面、Script、jSONデータかエラー画面が出力されます。
 
+![](https://github.com/S-Yajima/httprequest/wiki/img/08_not_redirect.png)
+
 例）302 リダイレクト
 
 リクエスト→レスポンス　２往復（以上）で、ブラウザに表示する画面、データが出力されます。
+
+![](https://github.com/S-Yajima/httprequest/wiki/img/07_redirect.png)
 
 １往復目
 Location:リダイレクト先URL
